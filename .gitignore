@@ -1,0 +1,33 @@
+# Sensitive files - API keys and credentials
+history.json
+history.json.backup
+.env
+
+# Downloaded data files
+*.csv
+*.zip
+downloaded_data_*/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
